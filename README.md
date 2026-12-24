@@ -28,7 +28,7 @@ A comprehensive REST API demonstrating Spring Boot best practices, authenticatio
 - JWT (JSON Web Tokens)
 - Maven
 - JavaMail API
-- Angular 21
+- Angular 22
 
 ## API Endpoints
 
@@ -56,7 +56,7 @@ A comprehensive REST API demonstrating Spring Boot best practices, authenticatio
 
 - Java 21
 - Maven 4.x
-- Angular 21.1.2
+- Angular 22.3.4
 - Gmail account with App Password enabled
 
 ## Setup
@@ -278,4 +278,4 @@ MIT License - feel free to use for learning purposes
 
 ## Contact
 
-[Aleksei Gedz] - [https://www.linkedin.com/in/aleksei-gedz-b1ba5561/]
+[Aleksei Gedz](https://www.linkedin.com/in/aleksei-gedz-b1ba5561/)
