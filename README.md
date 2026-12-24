@@ -28,7 +28,7 @@ A comprehensive REST API demonstrating Spring Boot best practices, authenticatio
 - JWT (JSON Web Tokens)
 - Maven
 - JavaMail API
-- Angular 21.1.1
+- Angular 21
 
 ## API Endpoints
 
@@ -37,7 +37,7 @@ A comprehensive REST API demonstrating Spring Boot best practices, authenticatio
 - `POST /api/auth/signup` - Register new user
 - `POST /api/auth/login` - Login (triggers 2FA email)
 - `POST /api/auth/verify` - Verify code and receive JWT token
-- `POST /api/auth/set-password` - Set password for Oauth logged users
+- `POST /api/auth/set-password` - Set password for OAuth logged users
 - `POST /api/auth/forgot-password` - Initializes forgot password logic
 - `GET /api/auth/validate-reset-password` - Compares token created for forgot-password and one received via e-mail
 - `POST /api/auth/reset-password` - Sets new password
@@ -245,7 +245,8 @@ Adjust allowed origins in `application.yaml` for production.
 working button at users page for Admin in frontend and with `Postman` or `requests.http`
 
 - should be logged in as `ADMIN` call seed endpoint
-  triggers [DataSeeder](./backend/src/main/java/ee/lio/utils/DataSeeder.java ) which populates DB with some random users
+  triggers `javafaker` [DataSeeder](./backend/src/main/java/ee/lio/utils/DataSeeder.java ) which populates DB with some
+  random users
   to see how pagination/sort/search works.
 
 ## Learning Focus
