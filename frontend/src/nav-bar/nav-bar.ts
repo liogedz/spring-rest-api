@@ -1,6 +1,6 @@
 import {Component, computed, inject, ChangeDetectionStrategy} from '@angular/core';
-import {DarkThemeSelectorService} from '../services/dark-theme-selector-service';
-import {AuthService} from '../services/auth-service';
+import {DarkThemeSelectorService} from '../profile/dark-theme-selector-service';
+import {AuthService} from '../users/auth-service';
 import {Role} from '../common/role';
 import {RouterLink} from '@angular/router';
 

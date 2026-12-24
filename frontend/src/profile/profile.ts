@@ -12,8 +12,8 @@ import {
   required,
   validate
 } from '@angular/forms/signals';
-import {UserService} from '../services/user-service';
-import {AuthService} from '../services/auth-service';
+import {UserService} from '../users/user-service';
+import {AuthService} from '../users/auth-service';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {ActivatedRoute, Router} from '@angular/router';
 import {firstValueFrom} from 'rxjs';

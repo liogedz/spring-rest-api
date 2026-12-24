@@ -1,7 +1,7 @@
 import {Component, computed, effect, inject, signal, ChangeDetectionStrategy} from '@angular/core';
-import {UserService} from '../services/user-service';
+import {UserService} from './user-service';
 import {RouterLink} from '@angular/router';
-import {AuthService} from '../services/auth-service';
+import {AuthService} from './auth-service';
 import {UserQuery} from '../common/user-query';
 import {MatSnackBar} from '@angular/material/snack-bar';
 

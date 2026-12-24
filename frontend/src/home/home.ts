@@ -1,5 +1,5 @@
 import {Component, computed, inject, ChangeDetectionStrategy} from '@angular/core';
-import {AuthService} from '../services/auth-service';
+import {AuthService} from '../users/auth-service';
 
 @Component({
   selector: 'app-home',

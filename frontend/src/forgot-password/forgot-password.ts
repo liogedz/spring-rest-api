@@ -13,7 +13,7 @@ import {MatSnackBar} from '@angular/material/snack-bar';
 import {ActivatedRoute, Router} from '@angular/router';
 import {ForgotData} from '../common/forgot-data';
 import {ResetPasswordData} from '../common/reset-password-data';
-import {AuthService} from '../services/auth-service';
+import {AuthService} from '../users/auth-service';
 import {firstValueFrom} from 'rxjs';
 
 @Component({

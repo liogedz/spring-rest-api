@@ -1,7 +1,7 @@
 import {Component, computed, signal, ChangeDetectionStrategy} from '@angular/core';
 import {form, FormField, FormRoot, readonly, required} from '@angular/forms/signals';
 import {VerifyData} from '../common/verify-data';
-import {AuthService} from '../services/auth-service';
+import {AuthService} from '../users/auth-service';
 import {ActivatedRoute} from '@angular/router';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {firstValueFrom} from 'rxjs';
