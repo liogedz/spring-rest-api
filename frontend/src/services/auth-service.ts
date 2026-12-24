@@ -1,15 +1,15 @@
 import {Injectable, signal, effect} from '@angular/core';
-import {ENVIRONMENT} from '@common/environment';
+import {ENVIRONMENT} from '../common/environment';
 import {HttpClient} from '@angular/common/http';
-import {RegData} from '@common/reg-data';
-import {ApiResponse} from '@common/api-response';
+import {RegData} from '../common/reg-data';
+import {ApiResponse} from '../common/api-response';
 import {Router} from '@angular/router';
-import {LoginData} from '@common/login-data';
-import {ProfileData} from '@common/profile-data';
-import {VerifyData} from '@common/verify-data';
-import {PasswordData} from '@common/password-data';
-import {ForgotData} from '@common/forgot-data';
-import {ResetPasswordData} from '@common/reset-password-data';
+import {LoginData} from '../common/login-data';
+import {ProfileData} from '../common/profile-data';
+import {VerifyData} from '../common/verify-data';
+import {PasswordData} from '../common/password-data';
+import {ForgotData} from '../common/forgot-data';
+import {ResetPasswordData} from '../common/reset-password-data';
 
 @Injectable({
   providedIn: 'root',

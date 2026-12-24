@@ -1,7 +1,7 @@
-import {Component, computed, inject, signal} from '@angular/core';
+import {Component, computed, inject, signal, ChangeDetectionStrategy} from '@angular/core';
 import {form, FormField, FormRoot, maxLength, minLength, required, validate} from '@angular/forms/signals';
-import {PasswordData} from '@common/password-data';
-import {AuthService} from '@services/auth-service';
+import {PasswordData} from '../common/password-data';
+import {AuthService} from '../services/auth-service';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {Router} from '@angular/router';
 import {firstValueFrom} from 'rxjs';
@@ -13,6 +13,7 @@ import {firstValueFrom} from 'rxjs';
     FormRoot
   ],
   templateUrl: './set-password.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './set-password.css',
 })
 export class SetPassword {

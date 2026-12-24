@@ -1,14 +1,14 @@
 import {Routes} from '@angular/router';
-import {unidentifiedGuard} from './guards/unidentified-guard';
-import {Login} from '@components/login/login';
-import {Register} from '@components/register/register';
-import {Profile} from '@components/profile/profile';
-import {authGuard} from './guards/auth-guard';
-import {Users} from '@components/users/users';
-import {Home} from '@components/home/home';
-import {Verify} from '@components/verify/verify';
-import {SetPassword} from '@components/set-password/set-password';
-import {ForgotPassword} from '@components/forgot-password/forgot-password';
+import {unidentifiedGuard} from '../guards/unidentified-guard';
+import {authGuard} from '../guards/auth-guard';
+import {Login} from '../login/login';
+import {Register} from '../register/register';
+import {Profile} from '../profile/profile';
+import {Users} from '../users/users';
+import {Home} from '../home/home';
+import {Verify} from '../verify/verify';
+import {ForgotPassword} from '../forgot-password/forgot-password';
+import {SetPassword} from '../set-password/set-password';
 
 export const routes: Routes = [
   {path: 'login', component: Login, canActivate: [unidentifiedGuard]},

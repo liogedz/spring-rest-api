@@ -1,7 +1,7 @@
-import {Component, computed, signal} from '@angular/core';
+import {Component, computed, signal, ChangeDetectionStrategy} from '@angular/core';
 import {form, FormField, FormRoot, readonly, required} from '@angular/forms/signals';
-import {VerifyData} from '@common/verify-data';
-import {AuthService} from '@services/auth-service';
+import {VerifyData} from '../common/verify-data';
+import {AuthService} from '../services/auth-service';
 import {ActivatedRoute} from '@angular/router';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {firstValueFrom} from 'rxjs';
@@ -13,6 +13,7 @@ import {firstValueFrom} from 'rxjs';
     FormRoot
   ],
   templateUrl: './verify.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './verify.css',
 })
 export class Verify {

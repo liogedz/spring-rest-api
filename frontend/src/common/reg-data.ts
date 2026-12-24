@@ -1,4 +1,5 @@
-import {Role} from '@common/role';
+import {Role} from './role';
+
 
 export interface RegData {
   name: string;

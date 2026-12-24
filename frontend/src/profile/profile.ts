@@ -1,6 +1,6 @@
-import {Component, computed, OnInit, signal} from '@angular/core';
-import {ProfileData} from '@common/profile-data';
-import {Role} from '@common/role';
+import {Component, computed, OnInit, signal, ChangeDetectionStrategy} from '@angular/core';
+import {ProfileData} from '../common/profile-data';
+import {Role} from '../common/role';
 import {
   email,
   form,
@@ -12,8 +12,8 @@ import {
   required,
   validate
 } from '@angular/forms/signals';
-import {UserService} from '@services/user-service';
-import {AuthService} from '@services/auth-service';
+import {UserService} from '../services/user-service';
+import {AuthService} from '../services/auth-service';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {ActivatedRoute, Router} from '@angular/router';
 import {firstValueFrom} from 'rxjs';
@@ -25,6 +25,7 @@ import {firstValueFrom} from 'rxjs';
     FormRoot
   ],
   templateUrl: './profile.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './profile.css',
 })
 export class Profile implements OnInit {

@@ -1,10 +1,10 @@
 import {computed, Injectable, signal} from '@angular/core';
-import {ENVIRONMENT} from "@common/environment";
+import {ENVIRONMENT} from "../common/environment";
 import {HttpClient, HttpParams} from '@angular/common/http';
-import {ProfileData} from '@common/profile-data';
-import {ApiResponse} from '@common/api-response';
-import {PagedResponse} from '@common/paged-response';
-import {UserQuery} from '@common/user-query';
+import {ProfileData} from '../common/profile-data';
+import {ApiResponse} from '../common/api-response';
+import {PagedResponse} from '../common/paged-response';
+import {UserQuery} from '../common/user-query';
 
 @Injectable({
   providedIn: 'root',

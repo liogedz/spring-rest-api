@@ -1,8 +1,8 @@
-import {Component, computed, signal} from '@angular/core';
-import {Role} from '@common/role';
+import {Component, computed, signal, ChangeDetectionStrategy} from '@angular/core';
+import {Role} from '../common/role';
 import {form, FormField, required, email, minLength, maxLength, validate, FormRoot} from '@angular/forms/signals';
-import {RegData} from '@common/reg-data';
-import {AuthService} from '@services/auth-service';
+import {RegData} from '../common/reg-data';
+import {AuthService} from '../services/auth-service';
 import {Router} from '@angular/router';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {firstValueFrom} from 'rxjs';
@@ -11,6 +11,7 @@ import {firstValueFrom} from 'rxjs';
   selector: 'app-register',
   imports: [FormField, FormRoot],
   templateUrl: './register.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './register.css',
 })
 

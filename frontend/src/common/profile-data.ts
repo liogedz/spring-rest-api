@@ -1,4 +1,4 @@
-import {Role} from '@common/role';
+import {Role} from './role';
 
 export interface ProfileData {
   id: number;

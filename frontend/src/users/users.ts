@@ -1,8 +1,8 @@
-import {Component, computed, effect, inject, signal} from '@angular/core';
-import {UserService} from '@services/user-service';
+import {Component, computed, effect, inject, signal, ChangeDetectionStrategy} from '@angular/core';
+import {UserService} from '../services/user-service';
 import {RouterLink} from '@angular/router';
-import {AuthService} from '@services/auth-service';
-import {UserQuery} from '@common/user-query';
+import {AuthService} from '../services/auth-service';
+import {UserQuery} from '../common/user-query';
 import {MatSnackBar} from '@angular/material/snack-bar';
 
 @Component({
@@ -11,6 +11,7 @@ import {MatSnackBar} from '@angular/material/snack-bar';
     RouterLink
   ],
   templateUrl: './users.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './users.css',
 })
 export class Users {

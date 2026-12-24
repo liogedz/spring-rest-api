@@ -1,4 +1,4 @@
-import {Component, computed, signal} from '@angular/core';
+import {Component, computed, signal, ChangeDetectionStrategy} from '@angular/core';
 import {
   email,
   form,
@@ -11,9 +11,9 @@ import {
 } from '@angular/forms/signals';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {ActivatedRoute, Router} from '@angular/router';
-import {ForgotData} from '@common/forgot-data';
-import {ResetPasswordData} from '@common/reset-password-data';
-import {AuthService} from '@services/auth-service';
+import {ForgotData} from '../common/forgot-data';
+import {ResetPasswordData} from '../common/reset-password-data';
+import {AuthService} from '../services/auth-service';
 import {firstValueFrom} from 'rxjs';
 
 @Component({
@@ -23,6 +23,7 @@ import {firstValueFrom} from 'rxjs';
     FormRoot
   ],
   templateUrl: './forgot-password.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './forgot-password.css',
 })
 export class ForgotPassword {

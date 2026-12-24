@@ -1,7 +1,7 @@
-import {Component, computed, signal} from '@angular/core';
-import {LoginData} from '@common/login-data';
+import {Component, computed, signal, ChangeDetectionStrategy} from '@angular/core';
+import {LoginData} from '../common/login-data';
 import {form, FormField, FormRoot, required} from '@angular/forms/signals';
-import {AuthService} from '@services/auth-service';
+import {AuthService} from '../services/auth-service';
 import {MatSnackBar} from '@angular/material/snack-bar';
 import {Router, RouterLink} from '@angular/router';
 import {firstValueFrom} from 'rxjs';
@@ -10,6 +10,7 @@ import {firstValueFrom} from 'rxjs';
   selector: 'app-login',
   imports: [FormField, RouterLink, FormRoot],
   templateUrl: './login.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './login.css',
 })
 export class Login {

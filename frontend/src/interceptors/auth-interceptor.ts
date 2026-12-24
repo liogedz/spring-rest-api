@@ -9,7 +9,7 @@ import {
 import {Observable, throwError} from 'rxjs';
 import {catchError} from 'rxjs/operators';
 import {Router} from '@angular/router';
-import {PUBLIC_END_POINTS} from '@common/publicEndPoints';
+import {PUBLIC_END_POINTS} from '../common/publicEndPoints';
 
 @Injectable()
 export class AuthInterceptor implements HttpInterceptor {
