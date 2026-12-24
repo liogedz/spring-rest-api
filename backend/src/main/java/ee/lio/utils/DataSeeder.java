@@ -1,6 +1,6 @@
 package ee.lio.utils;
 
-import com.github.javafaker.Faker;
+import net.datafaker.Faker;
 import ee.lio.model.AuthProvider;
 import ee.lio.model.Role;
 import ee.lio.model.User;
@@ -36,8 +36,8 @@ public class DataSeeder {
             User user = new User();
             user.setName(faker.name().fullName());
             user.setEmail(faker.internet().emailAddress());
-            user.setPassword(passwordEncoder.encode(faker.internet().password(8,
-                    16)));
+            user.setPassword(passwordEncoder.encode(
+                    faker.credentials().password(8, 16)));
             user.setRole(Role.ADMIN);
             user.setProvider(AuthProvider.LOCAL);
             user.setProviderId(null);
@@ -50,8 +50,8 @@ public class DataSeeder {
             User user = new User();
             user.setName(faker.name().fullName());
             user.setEmail(faker.internet().emailAddress());
-            user.setPassword(passwordEncoder.encode(faker.internet().password(8,
-                    16)));
+            user.setPassword(passwordEncoder.encode(
+                    faker.credentials().password(8, 16)));
             user.setRole(Role.USER);
             user.setProvider(AuthProvider.LOCAL);
             user.setProviderId(null);
@@ -64,8 +64,8 @@ public class DataSeeder {
             User user = new User();
             user.setName(faker.name().fullName());
             user.setEmail(faker.internet().emailAddress());
-            user.setPassword(passwordEncoder.encode(faker.internet().password(8,
-                    16)));
+            user.setPassword(passwordEncoder.encode(
+                    faker.credentials().password(8, 16)));
             user.setRole(Role.USER);
             user.setProvider(AuthProvider.GOOGLE);
             user.setProviderId(faker.idNumber().valid());
@@ -78,8 +78,8 @@ public class DataSeeder {
             User user = new User();
             user.setName(faker.name().fullName());
             user.setEmail(faker.internet().emailAddress());
-            user.setPassword(passwordEncoder.encode(faker.internet().password(8,
-                    16)));
+            user.setPassword(passwordEncoder.encode(
+                    faker.credentials().password(8, 16)));
             user.setRole(Role.USER);
             user.setProvider(AuthProvider.GITHUB);
             user.setProviderId(String.valueOf(faker.number().numberBetween(1000000,
